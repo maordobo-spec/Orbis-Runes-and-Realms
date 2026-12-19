@@ -1,0 +1,16 @@
+package com.example.orbisrunes.registry;
+
+import com.example.orbisrunes.OrbisRunesMod;
+import net.minecraft.world.item.Item;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+public class ModItems {
+    public static final DeferredRegister.Items ITEMS =
+        DeferredRegister.createItems(OrbisRunesMod.MOD_ID);
+
+    public static final DeferredItem<Item> RUNE_SHARD = ITEMS.register(
+        "rune_shard",
+        () -> new Item(new Item.Properties())
+    );
+}
